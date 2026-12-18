@@ -34,6 +34,12 @@
   </thead>
   <tbody>
     <tr>
+      <td><b>🖼️ Lively Wallpaper (Rust)</b></td>
+      <td>Native Windows Rust rewrite of Lively Wallpaper (15-crate workspace, Slint Fluent UI, Win32/WebView2/WMF/mpv/libVLC, gRPC IPC) cutting matched playing CPU by 68%, memory by 36%, and installer size by 26%, with all 570 automated parity checks verified.</td>
+      <td align="center"><code>Rust</code> <code>Win32</code> <code>Slint</code> <code>WebView2</code> <code>gRPC</code></td>
+      <td align="center"><a href="https://github.com/New-President/lively"><b>View Repo →</b></a></td>
+    </tr>
+    <tr>
       <td><b>🚌 NUS Bus Tracker</b></td>
       <td>Real-time campus transit tracker with live telemetry, Turso DB, Leaflet maps, and automated cron polling.</td>
       <td align="center"><code>JavaScript</code> <code>Node.js</code> <code>Turso</code> <code>Leaflet</code></td>
@@ -92,7 +98,7 @@
 <div align="center">
   <p><b>Languages</b></p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,cs,js,java,dart,html,css" alt="Languages" />
+    <img src="https://skillicons.dev/icons?i=rust,py,cs,js,java,dart,html,css" alt="Languages" />
   </a>
   
   <p><b>Frameworks, Libraries & AI</b></p>
@@ -141,5 +147,5 @@
 </div>
 
 <p align="center">
-  <sub>Last Edited on: 22/9/2026</sub>
+  <sub>Last Edited on: 18/12/2026</sub>
 </p>
